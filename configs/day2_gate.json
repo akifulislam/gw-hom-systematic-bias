@@ -1,0 +1,9 @@
+{
+  "sxs_id": "SXS:BBH:2499v3.0",
+  "n_runs_completed": 11,
+  "summary_csv": "/Users/akifulislam/gw_hom_bias/results/day2_pe_summary.csv",
+  "bayes_factors_csv": "/Users/akifulislam/gw_hom_bias/results/day2_bayes_factors.csv",
+  "overview_fig": "/Users/akifulislam/gw_hom_bias/figures/day2_pe_overview.pdf",
+  "total_runtime_min": 465.24,
+  "any_prior_clipping": false
+}

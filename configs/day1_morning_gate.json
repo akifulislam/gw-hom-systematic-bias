@@ -1,0 +1,29 @@
+{
+  "sxs_id": "SXS:BBH:2499v3.0",
+  "seed": 20261230,
+  "M_tot_msun_detector_frame": 110.0,
+  "M_min_safe_msun": 105.07,
+  "q_sxs_m1_over_m2": 4.000020630349885,
+  "q_bilby_m2_over_m1": 0.24999871060978232,
+  "mc_msun": 36.63227310940611,
+  "m1_msun": 88.00009077316496,
+  "m2_msun": 21.99990922683504,
+  "chi_eff": 7.187154864855098e-06,
+  "target_net_snr": 30.0,
+  "f_min_hz": 25.0,
+  "f_max_hz": 512.0,
+  "sky_params": {
+    "ra": 1.375,
+    "dec": -0.35,
+    "psi": 0.4,
+    "geocent_time": 1126259462.4,
+    "phi_ref": 0.0
+  },
+  "dL_Mpc_by_inclination": {
+    "0": 962.05,
+    "60": 493.818,
+    "80": 200.813
+  },
+  "gate_1_band_entry_pass": true,
+  "gate_2_monotonic_hm_pass": true
+}
