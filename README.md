@@ -22,7 +22,7 @@ The benchmark pairs **numerical relativity (NR) injections** with both **linear 
 | **NR Injection** | `SXS:BBH:2499v3.0` (12 modes: `(2,±2), (2,±1), (3,±3), (3,±2), (4,±4), (4,±3)`) |
 | **Total Mass / Chirp Mass** | $M_{\mathrm{tot}} = 110.00\,M_\odot$, $\mathcal{M}_c = 36.632\,M_\odot$ |
 | **Mass Ratio** | $q_{\mathrm{SXS}} = m_1/m_2 = 4.00002$ ($q_{\mathrm{Bilby}} = m_2/m_1 = 0.25000$) |
-| **Spins** | Non-spinning: $\chi_{\mathrm{eff}} = +7.19 \times 10^{-6}$ ($|\chi_{1,2}| ~ 1e-6$) |
+| **Spins** | Non-spinning: $\chi_{\mathrm{eff}} = +7.19 \times 10^{-6}~(|\mathrm{eff}_{1,2}| ~ 1e-6)$ |
 | **Network / PSD / Band** | H1 + L1, aLIGO design PSD, `[25.0, 512.0] Hz`, `2048 Hz` sample rate, `8.0 s` segment |
 | **Fixed Sky & Time** | `ra = 1.375 rad`, `dec = -0.35 rad`, `psi = 0.4 rad`, `geocent_time = 1126259462.4 s` |
 | **Frame Sign Alignment** | `POLARIZATION_SIGN = -1.0` ($\psi \to \psi + \pi/2$) |
