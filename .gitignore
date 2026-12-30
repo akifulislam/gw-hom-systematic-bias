@@ -1,0 +1,12 @@
+# Python / Jupyter
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+
+# Large regenerable caches / intermediate sampler checkpoints
+data/bilby_dist_lookup.npz
+results/bilby/*/*_resume.pickle
+results/bilby/*/*.log
+
+# macOS
+.DS_Store
