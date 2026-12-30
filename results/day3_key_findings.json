@@ -1,0 +1,36 @@
+{
+  "sxs_id": "SXS:BBH:2499v3.0",
+  "truth": {
+    "M_tot_msun": 110.0,
+    "mc_msun": 36.63227310940611,
+    "q_sxs": 4.000020630349885,
+    "q_bilby": 0.24999871060978232,
+    "chi_eff": 7.187154864855098e-06,
+    "f_band_hz": [
+      25.0,
+      512.0
+    ],
+    "polarization_sign": -1.0,
+    "dL_true_mpc_by_inc": {
+      "0": 962.05,
+      "60": 493.818,
+      "80": 200.813
+    }
+  },
+  "total_day2_runtime_min": 465.24,
+  "any_prior_clipping": false,
+  "face_on_occam_ln_ratio_pred": -2.483,
+  "face_on_lnB_XHM_vs_XAS": -2.977,
+  "inc60_lnB_XHM_vs_XAS": 51.338,
+  "inc80_lnB_XHM_vs_XAS": 68.198,
+  "snr_scaling_ratio_Mc_z_80_over_30": 3.505,
+  "snr_scaling_ratio_q_z_80_over_30": 3.363,
+  "snr_scaling_linear_expectation": 2.667,
+  "bimodal_runs": [
+    "inc0_IMRPhenomD_zn_rho30",
+    "inc0_IMRPhenomXAS_zn_rho30",
+    "inc60_IMRPhenomD_zn_rho30",
+    "inc60_IMRPhenomXAS_zn_rho30",
+    "inc80_IMRPhenomXHM_zn_rho30"
+  ]
+}
