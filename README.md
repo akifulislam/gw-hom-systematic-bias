@@ -1,6 +1,6 @@
 # Higher-Order Mode Systematic Bias Benchmark (`SXS:BBH:2499v3.0`)
 
-Reproducible Bayesian parameter estimation (PE) study quantifying systematic parameter biases caused by omitting higher-order gravitational-wave modes (`(3,3)`, `(2,1)`, `(4,4)`, `(3,2)`) in a non-spinning, mass-ratio $q = 4$ binary black hole merger.
+Bayesian parameter estimation (PE) study quantifying systematic parameter biases caused by omitting higher-order gravitational-wave modes (`(3,3)`, `(2,1)`, `(4,4)`, `(3,2)`) in a non-spinning, mass-ratio $q = 4$ binary black hole merger.
 
 The benchmark pairs **numerical relativity (NR) injections** with both **linear Fisher / Cutler–Vallisneri (CV) forecasts** and **full nested-sampling Bayesian inference (`Bilby` + `dynesty`)**, verifying every frame convention through automated null-test gates.
 
