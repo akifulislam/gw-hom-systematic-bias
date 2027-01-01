@@ -35,7 +35,7 @@ The benchmark pairs **numerical relativity (NR) injections** with both **linear 
 
 ## Quantitative Summary
 
-### 1. Day 1 Linear Cutler–Vallisneri Forecast ($\rho_{\mathrm{net}} = 30$, except final row)
+### 1. Linear Cutler–Vallisneri Forecast ($\rho_{\mathrm{net}} = 30$, except final row)
 
 Finite-difference convergence check ($\epsilon$ vs $\epsilon/2$ on $\mathrm{diag}(\Gamma)$, $\iota = 60^\circ$ XAS): `max rel diff = 8.77e-05`. All 10 inversions passed (`inv_ok`). SNR-scaling check: `z_Mc(80)/z_Mc(30) = 2.6667` (exact: `2.6667`).
 
@@ -52,7 +52,7 @@ Finite-difference convergence check ($\epsilon$ vs $\epsilon/2$ on $\mathrm{diag
 | 80 | `IMRPhenomXHM` | 30 | 0.000 | `+0.207` (`+0.347`) | `+0.005` (`+0.387`) | `+5.141` (`+0.389`) | `-0.196` |
 | 60 | `IMRPhenomXAS` | 80 | 0.072 | `-7.970` (`-7.177`) | `-0.090` (`-6.470`) | `-132.795` (`-3.042`) | `-0.939` |
 
-### 2. Day 2 Full Bayesian Recovery (11 `Bilby` + `dynesty` Runs)
+### 2. Full Bayesian Recovery (11 `Bilby` + `dynesty` Runs)
 
 Standardized bias $z_\theta = (\theta_{\mathrm{med}} - \theta_{\mathrm{true}})/\sigma_\theta$. All runs recorded `clip_flags = none`.
 
@@ -116,9 +116,9 @@ gw-hom-systematic-bias/
 
 ## Workflow Milestones
 
-- **Day 1 (`M1`):** SXS ingestion, band-entry & HM monotonicity gates (`D1-M1`, `D1-M2`), wave-frame sign fix `POLARIZATION_SIGN = -1.0` (`D1-A1`), and Fisher / Cutler–Vallisneri predictions (`D1-A2`).
-- **Day 2 (`M2`):** Standalone multiprocessing worker with `PriorDict` constraint-unwrapping & `dynesty < 3.0` pin (`D2-M1`), Gate 3 face-on null test (`D2-M2`), Phase A fast `(2,2)`-only sweep (`D2-A1`), and Phase B `IMRPhenomXHM` runs (`D2-B1`).
-- **Day 3 (`M3`):** Likelihood & KDE bimodality audit (`D3-1`), overlaid corner & stress-test figures (`D3-2`), CV-vs-Bilby and Bayes-factor figures + LaTeX tables (`D3-3`), and reproducible bundle + `v1.0.0` SHA-256 manifest (`D3-4`).
+- **Section 1 (`M1`):** SXS ingestion, band-entry & HM monotonicity gates (`D1-M1`, `D1-M2`), wave-frame sign fix `POLARIZATION_SIGN = -1.0` (`D1-A1`), and Fisher / Cutler–Vallisneri predictions (`D1-A2`).
+- **Section 2 (`M2`):** Standalone multiprocessing worker with `PriorDict` constraint-unwrapping & `dynesty < 3.0` pin (`D2-M1`), Gate 3 face-on null test (`D2-M2`), Phase A fast `(2,2)`-only sweep (`D2-A1`), and Phase B `IMRPhenomXHM` runs (`D2-B1`).
+- **Section 3 (`M3`):** Likelihood & KDE bimodality audit (`D3-1`), overlaid corner & stress-test figures (`D3-2`), CV-vs-Bilby and Bayes-factor figures + LaTeX tables (`D3-3`), and reproducible bundle + `v1.0.0` SHA-256 manifest (`D3-4`).
 
 ---
 
